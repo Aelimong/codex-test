@@ -1,0 +1,8 @@
+[project]
+name = "toy-pattern-mvp"
+version = "0.1.0"
+description = "MVP for plush toy seam-based pattern generation"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["toy_pattern_mvp"]
